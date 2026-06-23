@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador de CEP Nacional</title>
+    <link rel="stylesheet" href="atividade5.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 Buscador de CEP Nacional</h1>
+        
+        <form id="cepForm">
+            <label for="cepInput">Digite o CEP (pode usar hífen ou pontos):</label>
+            <input type="text" id="cepInput" placeholder="Ex: 01001-000 ou 70040010" required>
+            <button type="submit" id="btnBuscar">Buscar</button>
+        </form>
+
+        <div id="resultado" class="hidden">
+            <h3>Endereço Encontrado</h3>
+            <p id="enderecoTexto"></p>
+            <p id="dataHoraTexto" class="timestamp"></p>
+            
+            <h4>JSON Retornado pela API:</h4>
+            <pre id="jsonExibicao"></pre>
+        </div>
+
+        <div id="historicoSection">
+            <h3>Últimos CEPs Pesquisados</h3>
+            <ul id="listaHistorico"></ul>
+        </div>
+    </div>
+
+    <script src="atividade5.js"></script>
+</body>
+</html>
